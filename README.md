@@ -2,32 +2,32 @@
   <img src="docs/banner.png" alt="Mod banner">
 </p>
 
-<h1 align="center">HidePacks</h1>
+<h1 align="center">HidePacks | PC 1.40.8</h1>
 
 <p align="center">
   <b>Hide the official packs you never play</b><br>
-  A new eye tab in the Beat Saber solo menu, for Quest
 </p>
 
 <p align="center">
   <img alt="Beat Saber 1.40.8" src="https://img.shields.io/badge/Beat%20Saber-1.40.8-blue">
-  <img alt="Quest" src="https://img.shields.io/badge/Quest-3-blue">
+  <img alt="Platform" src="https://img.shields.io/badge/Platform-PC-blue">
   <img alt="License GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-green">
 </p>
 
-<p align="center">
-  <img src="docs/demo.gif" alt="Opening the eye tab, turning packs off and applying">
-</p>
+## Whats new in the PC Port
+
+- Standalone **HidePacks** main-menu button and BSML panel (no Quest `CategoryTabs` dependency)
+- Live DLC ownership tags (`[OWNED]`, `[NOT OWNED]`, `[CHECKING]`) with color-coded subtitles and a 15-minute session cache
+- **Hide Unowned** / **Show Unowned** toggle derived from current hidden selections, plus scroll-position preservation
+- `Applied: X hidden` status message and a red `Keep 1 visible` guard
 
 ## What it does
 
-- Adds an **eye tab** to the Solo category bar with every official pack, its cover and a switch
 - Turn a pack off, press **Apply**, and it is gone from the pack list
 - Your choice is saved and kept between sessions
 - Custom songs, custom packs and playlists are never touched
 
 <p align="center">
-  <img src="docs/panel.jpg" width="48%" alt="The eye tab with the pack list and buttons">
   <img src="docs/hidden.jpg" width="48%" alt="The pack list with some packs hidden">
 </p>
 
@@ -36,15 +36,16 @@
 | Button | What it does |
 |---|---|
 | **All** / **Only DLC** | Filters the list you see, switches stay as they are |
-| **Reset** | Turns every switch on |
-| **Cancel** | Goes back to what is saved |
-| **Apply** | Saves and takes effect right away |
+| **Hide Unowned** / **Show Unowned** | Toggles hiding all unowned DLC packs based on current state |
+| **Reset** | Clears pending hidden selections |
+| **Cancel** | Goes back to what is saved and closes the panel |
+| **Apply** | Saves and takes effect right away (shows `Applied: X hidden` for 3 seconds) |
 
 At least one pack has to stay visible.
 
 ## Install
 
-Add `HidePacks.qmod` from the [releases](../../releases) to MBF. It needs [CategoryTabs](https://github.com/ThiagoAnd/Quest.CategoryTabs), and MBF installs it for you.
+Add `HidePacks.dll` from the [releases](../../releases) to `Beat Saber/Plugins`.
 
 ## Versions
 
@@ -53,27 +54,29 @@ Add `HidePacks.qmod` from the [releases](../../releases) to MBF. It needs [Categ
 
 ## Config
 
-Hidden packs are saved in `/sdcard/ModData/com.beatgames.beatsaber/Configs/HidePacks.json`:
+Hidden packs are saved in `/UserData/HidePacks.json`:
 
 ```json
-{"hidden": ["OstVol1", "Camellia"]}
+{
+  "Hidden": [
+    "OstVol1",
+    "Camellia"
+  ]
+}
 ```
 
 You can edit it by hand. Ids for 1.40.8 are `OstVol1` to `OstVol7`, `Extras`, `Camellia` and the DLC ones such as `Monstercat`, `LinkinPark`, `LinkinPark2` or `ShockDrop`.
 
-## Without CategoryTabs
-
-The eye tab does not appear and no pack is hidden, so nothing stays hidden with no way to undo it. The log says so.
 
 ## Problems
 
-Send `/sdcard/ModData/com.beatgames.beatsaber/logs2/HidePacks.log`.
 Errors start with `HIDEPACKS ERROR`.
 
 ## Credits
 
 Made by **S4lezardv**
-Tabs and paging by [CategoryTabs](https://github.com/ThiagoAnd/Quest.CategoryTabs)
+
+Original Quest Mod by [**ThiagoAnd**](https://github.com/ThiagoAnd/Quest.HidePacks)
 
 ## License
 

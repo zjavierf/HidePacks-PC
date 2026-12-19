@@ -1,0 +1,33 @@
+﻿<!-- Spaces: <horizontal> <text text=" " font-size="4" color="#00000000"/> </horizontal> -->
+
+<bg anchor-pos-y="-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd">
+
+    <!-- Custom Title -->
+    <horizontal anchor-pos-y="50" vertical-fit="PreferredSize" horizontal-fit="PreferredSize" spacing="4" bg="round-rect-panel" bg-alpha="0.8" pref-height="10" pref-width="50">
+        <text text="HidePacks" font-color="orange" font-size="7" align="Center"/>
+    </horizontal>
+
+    <!-- Exit Button -->
+    <clickable-image src="HidePacks.Resources.exitIcon.png" on-click="BackButton" hover-hint="Exit" highlight-color="red" scale="0.5" anchor-pos-y="50" anchor-pos-x="-35"/>
+
+    <vertical anchor-pos-y="10" child-control-width="true" pref-width="100" horizontal-fit="PreferredSize">
+        <vertical vertical-fit="PreferredSize" pref-height="65" pref-width="85" bg="round-rect-panel" bg-alpha="0.7">
+            <horizontal pref-height="9.6" pref-width="85">
+                <button text="All" on-click="FilterAll" pref-height="8" pref-width="19"/>
+                <button text="Only DLC" on-click="FilterOnlyDlc" pref-height="8" pref-width="21"/>
+                <button text="~UnownedButtonText" on-click="ToggleUnownedPacks" pref-height="8" pref-width="32"/>
+            </horizontal>
+
+            <vertical pref-height="40" pref-width="60">
+                <text text="~CounterText" font-size="3.5" align="Center"/>
+                <list expand-cell="false" id="packs-list" content="PackCells" select-cell="OnPackCellSelected"/>
+            </vertical>
+
+            <horizontal spacing="-10">
+                <button text="Reset" face-color="red" on-click="ResetPacks" pref-height="8" pref-width="18"/>
+                <button text="Cancel" on-click="CancelPacks" pref-height="8" pref-width="18"/>
+                <action-button text="Apply" face-color="lime" on-click="ApplyPacks" pref-height="8" pref-width="18"/>
+            </horizontal>
+        </vertical>
+    </vertical>
+</bg>
