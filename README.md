@@ -2,7 +2,7 @@
 
 # HidePacks | PC Port (1.40.8)
 
-<img width="800" height="493" alt="HidePacks PC Port" src=HidePacks/Resources/banner.png />
+<img alt="HidePacks Banner" src=HidePacks/Resources/banner.png />
 
 <p>
  <img alt="Beat Saber 1.40.8" src="https://img.shields.io/badge/Beat%20Saber-1.40.8-blue">
@@ -29,7 +29,7 @@
 - Custom songs, custom packs and playlists are never touched
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8ed6abce-a4e6-41f4-b282-65b78141182f" width="48%" alt="User Interface">
+  <img src="https://github.com/user-attachments/assets/8ed6abce-a4e6-41f4-b282-65b78141182f" width="75%" alt="User Interface">
 </p>
 
 ## How to use
