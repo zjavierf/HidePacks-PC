@@ -1,18 +1,19 @@
-<p align="center">
-  <img src="docs/banner.png" alt="Mod banner">
-</p>
+<div align="center">
 
-<h1 align="center">HidePacks | PC 1.40.8</h1>
+# HidePacks | PC Port (1.40.8)
 
-<p align="center">
-  <b>Hide the official packs you never play</b><br>
-</p>
+<img width="800" height="493" alt="HidePacks PC Port" src=HidePacks/Resources/banner.png />
 
-<p align="center">
-  <img alt="Beat Saber 1.40.8" src="https://img.shields.io/badge/Beat%20Saber-1.40.8-blue">
+<p>
+ <img alt="Beat Saber 1.40.8" src="https://img.shields.io/badge/Beat%20Saber-1.40.8-blue">
   <img alt="Platform" src="https://img.shields.io/badge/Platform-PC-blue">
   <img alt="License GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-green">
 </p>
+
+  Hide the packs you will never play
+  
+</div>
+
 
 ## Whats new in the PC Port
 
@@ -28,7 +29,7 @@
 - Custom songs, custom packs and playlists are never touched
 
 <p align="center">
-  <img src="docs/hidden.jpg" width="48%" alt="The pack list with some packs hidden">
+  <img src="https://github.com/user-attachments/assets/8ed6abce-a4e6-41f4-b282-65b78141182f" width="48%" alt="User Interface">
 </p>
 
 ## How to use
