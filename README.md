@@ -82,3 +82,6 @@ Original Quest Mod by [**ThiagoAnd**](https://github.com/ThiagoAnd/Quest.HidePac
 ## License
 
 GPL-3.0, see [LICENSE](LICENSE)
+
+## AI Usage Disclaimer
+*Made with AI assistance; manually reviewed and tested on Beat Saber 1.40.8.*
